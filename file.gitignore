@@ -1,0 +1,25 @@
+# Maven
+target/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring config (local only)
+application-local.yml
+application-local.properties
+
+# Compiled files
+*.class
