@@ -9,5 +9,4 @@ public class LogicoyApplication {
 	public static void main(String[] args) {
 		SpringApplication.run(LogicoyApplication.class, args);
 	}
-
 }
